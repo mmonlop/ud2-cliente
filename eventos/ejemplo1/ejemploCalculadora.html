@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <input
+      type="text"
+      name="pantallaCalculadora"
+      value="0"
+      style="text-align: right"
+      id="pantalla"
+    />
+    <div id="botonera">
+      <button id="b1">1</button>
+      <button id="b2">2</button>
+      <button id="b3">3</button><br />
+      <button id="b4">4</button>
+      <button id="b5">5</button>
+      <button id="b6">6</button><br />
+      <button id="b7">7</button>
+      <button id="b8">8</button>
+      <button id="b9">9</button><br />
+      <button id="b0">0</button>
+    </div>
+  </body>
+
+  <script>
+
+    if (event.target === "BUTTON") {
+    const manejadora = (event) => document.getElementById("pantalla").value = (event.target.textContent);
+    
+    document.getElementById("botonera").addEventListener("click",manejadora);
+
+    }
+    
+
+  </script>
+</html>

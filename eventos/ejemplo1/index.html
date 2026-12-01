@@ -1,0 +1,46 @@
+<!--23/11/2026-->
+<!-- COMO AÑADIR EVENTOS A UN OBJETO DESDE HTML, JS(.onclick), JS(addEventListener) -->
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <!--DESDE HTML-->
+    <div id="capa" onclick="capaPulsada(event)">Texto sobre el que pulsar 1</div>
+    <div id="salida"></div>
+
+
+    <!--DESDE JS (METODO A)--> <br>
+    <div id="capa2">Texto sobre el que pulsar 2</div>
+
+    <!--DESDE JS (METODO B)--> <br>
+
+    <div id="capa3">Texto sobre el que pulsar 3</div>
+    
+    
+</body>
+<script>
+
+// METODO 1
+function capaPulsada(event) {
+    const posX = event.clientX;
+    const posY = event.clientY;
+
+    document.getElementById("salida").innerHTML = "X: "+ posX + " Y: "+ posY
+}
+
+// METODO 2: objetoHTML + funcion 
+document.getElementById("capa2").onclick = capaPulsada
+
+
+// METODO 3: add
+document.getElementById("capa3").addEventListener("click",capaPulsada)
+
+
+</script>
+</html>

@@ -1,0 +1,33 @@
+<!--24/11/2026-->
+<!-- CON .onclick SE SOBREESCRIBE, CON .addEventListener NO, SE AÑADE A UNA COLECCION.  -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="capa">Texto pulsar</div>
+    
+</body>
+<script>
+
+//document.getElementById("capa").addEventListener("click",manejadora1)
+
+document.getElementById("capa").onclick = manejadora1
+document.getElementById("capa").oncontextmenu= manejadora2
+
+function manejadora1(event) {
+    alert("Manejadora 1")
+}
+
+function manejadora2(event) {
+    //prevenDefault para que no se comporte por defecto
+    event.preventDefault()
+    alert("Manejadora 2")    
+}
+
+</script>
+</html>
